@@ -20,6 +20,20 @@
   font-family: "Inter", "Cairo", sans-serif;
 }
 
+.page-premium h1,
+.page-premium h2,
+.page-premium h3,
+.page-premium h4,
+.page-premium h5,
+.page-premium h6 {
+  color: #ffffff;
+}
+
+.page-premium p,
+.page-premium li {
+  color: var(--pst-text-secondary);
+}
+
 .page-premium #canvas,
 .page-premium-home #canvas {
   position: fixed;
@@ -67,6 +81,7 @@
   font-weight: 700;
   line-height: 1.15;
   margin: 0 0 20px;
+  color: #ffffff;
 }
 
 .premium-page-hero h1 .gradient-text {
@@ -97,6 +112,7 @@
 .premium-section-title h2 {
   font-size: clamp(1.5rem, 3vw, 2.25rem);
   margin: 0 0 12px;
+  color: #ffffff;
 }
 
 .premium-section-title p {
@@ -145,6 +161,8 @@
 .premium-glass-card h3 {
   font-size: 1.25rem;
   margin: 0 0 12px;
+  color: #ffffff;
+  font-weight: 700;
 }
 
 .premium-glass-card p {
@@ -259,6 +277,7 @@
 .premium-project-card h3 {
   margin: 0 0 6px;
   font-size: 1.15rem;
+  color: #ffffff;
 }
 
 .premium-project-card p {
@@ -317,6 +336,8 @@
 .premium-about-split h2 {
   font-size: 2rem;
   margin: 0 0 16px;
+  color: #ffffff;
+  font-weight: 700;
 }
 
 .premium-about-split p {
@@ -377,6 +398,7 @@
 .premium-contact-card h3 {
   margin: 0 0 8px;
   font-size: 1.1rem;
+  color: #ffffff;
 }
 
 .premium-contact-card p {
@@ -449,6 +471,7 @@
 .premium-cta-band h2 {
   margin: 0 0 12px;
   font-size: clamp(1.5rem, 3vw, 2rem);
+  color: #ffffff;
 }
 
 .premium-cta-band p {
